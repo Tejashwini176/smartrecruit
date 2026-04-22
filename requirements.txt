@@ -1,0 +1,11 @@
+ 
+pymupdf 
+pandas 
+numpy 
+faiss-cpu 
+psycopg2-binary 
+google-genai 
+python-dotenv 
+streamlit 
+streamlit-calendar 
+matplotlib
